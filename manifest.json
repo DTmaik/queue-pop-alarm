@@ -1,0 +1,10 @@
+{
+    "files": {
+        "README.md": "765c80e1986332f43c2c5ff275a43ccf80144e0681bede76c3254d1a90ee2ab5",
+        "dungeons.json": "d8a9cff137ef9702f1bb165d05bdd88a51f53e597f914a7603136ec59c7bb1e2",
+        "index.js": "b34d2e27abbe85ec958b97399d28c2c5d594f5c732eb29ad98175b93602f9b7b",
+        "module.json": "409e0449f3e2bf503fa349d52bd6135432fcbb21f4ce167e5026caa01f972d48",
+        "notifier.js": "07c6d17f794390041daf45b2f3210ce4415aafc777596e00562272ded4102e67",
+        "settings_migrator.js": "13c4b578b5d859e0c9a22c0e6e918afbd315a9609a2a1ebd8c36b2f792008272"
+    }
+}

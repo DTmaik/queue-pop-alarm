@@ -1,0 +1,19 @@
+{
+    "name": "queue-pop-alarm",
+    "author": "DTmaik",
+    "description": "TERA flashes in the taskbar for dungeon pops, invites, ready checks, trades and whispers while you are alt-tabbed.",
+    "version": "1.2",
+    "options": {
+        "cliName": "Queue Pop Alarm",
+        "guiName": "Queue Pop Alarm",
+        "settingsVersion": 2,
+        "settingsFile": "config.json",
+        "settingsMigrator": "settings_migrator.js",
+        "reloadable": true
+    },
+    "servers": [
+        "https://raw.githubusercontent.com/DTmaik/queue-pop-alarm/main/"
+    ],
+    "supportUrl": "https://github.com/DTmaik/queue-pop-alarm/issues",
+    "disableAutoUpdate": false
+}
