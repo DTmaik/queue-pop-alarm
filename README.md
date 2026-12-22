@@ -1,5 +1,7 @@
 # Queue Pop Alarm
 
+A TERA Toolbox mod for Classic TERA.
+
 TERA flashes in the taskbar when something needs you while you are alt-tabbed: dungeon or battleground pop, party invite, ready check, trade request, party application, whisper. The chat then tells you what happened.
 
 ## Commands
